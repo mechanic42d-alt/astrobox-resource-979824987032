@@ -1,0 +1,55 @@
+{
+  "item": {
+    "id": "979824987032",
+    "restype": "watchface",
+    "name": "马克85",
+    "description": "《马克85》是 Kidming 的个人交互设计展示。本作品未获官方授权，与 Marvel、AstroBox、小米及设备厂商无关。涉及的角色及相关形象归各自权利人所有。\n\n腕上交互体验。通过爱发电订单解锁后，可在手环上安装体验。\n\n会员可凭会员资格兑换激活码体验。请在爱发电私信 Kidming，并注明手环完整型号。\n\n把 360° 旋转、全息读时和舱灯切换做进一块手环表盘。\n\n### 玩法\n- 轻点屏幕中部，切换机身扫描和圆形全息两种读时界面。\n- 快速连点中部三次，进入旋转展示。左右拖动可手动旋转，双击两侧调节自动旋转的方向和速度。\n- 手动旋转时长按，恢复自动旋转。轻点屏幕上沿，开关舱灯。\n- 再连点中部三次，等画面回正后恢复读时。底部显示电量，息屏显示时分。",
+    "preview": [
+      "media/02-全息时间.webp",
+      "media/03-重力互动.webp",
+      "media/04-旋转展示.webp",
+      "media/05-灯光切换.webp",
+      "media/04-模型署名与声明.png"
+    ],
+    "icon": "media/马克85-圆形反应堆.webp",
+    "cover": "media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webp",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "小红书实机展示",
+      "url": "https://xhslink.cn/o/8WbwxFMnREF",
+      "icon": "video"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/钢铁侠-黑色整备舱-小米手环11-r39.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/钢铁侠-黑色整备舱-小米手环11-r39.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/钢铁侠-黑色整备舱-小米手环11-r39.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/钢铁侠-黑色整备舱-小米手环11-r39.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
